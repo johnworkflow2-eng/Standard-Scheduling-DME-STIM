@@ -1,0 +1,29 @@
+.alert {
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.alert--success {
+  background-color: #10b981;
+  color: white;
+}
+
+.alert--error {
+  background-color: #dc2626;
+  color: white;
+}
+
+.alert--warning {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.alert--info {
+  background-color: #3b82f6;
+  color: white;
+}

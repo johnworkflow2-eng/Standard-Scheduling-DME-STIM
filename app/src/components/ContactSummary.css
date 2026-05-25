@@ -1,0 +1,57 @@
+.contact-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 2px solid #cbd5e1;
+  border-radius: 6px;
+  background: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 100px;
+  justify-content: center;
+}
+
+.contact-summary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.contact-summary:active {
+  transform: translateY(0);
+}
+
+.contact-summary.expanded {
+  background: #3b82f6;
+  border-color: #2563eb;
+  color: white;
+}
+
+.contact-summary-icons {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-family: monospace;
+  opacity: 0.9;
+}
+
+.contact-summary-arrow {
+  font-size: 10px;
+  transition: transform 0.3s ease;
+  margin-left: 4px;
+}
+
+.contact-summary-arrow.up {
+  transform: rotate(180deg);
+}
+
+.contact-summary-arrow.down {
+  transform: rotate(0deg);
+}
+
+/* Focus styles for accessibility */
+.contact-summary:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}

@@ -1,0 +1,131 @@
+/* ── ManualAddCaseRow styles ──────────────────────────────────────────────── */
+
+/* The add row sits at the bottom of the Case Table */
+.mar-row {
+  background: #f0f4ff;
+  border-top: 2px dashed #c7d2fe;
+}
+
+.mar-row:hover {
+  background: #e8edff;
+}
+
+.mar-row td {
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+
+/* Compact inline form (no headers loaded yet) */
+.mar-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 4px 0;
+}
+
+.mar-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #3730a3;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+/* Case Number text input */
+.mar-input {
+  border: 1.5px solid #a5b4fc;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 12px;
+  color: #1f2937;
+  background: #ffffff;
+  width: 130px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mar-input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.mar-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Priority dropdown */
+.mar-select {
+  border: 1.5px solid #a5b4fc;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 12px;
+  color: #1f2937;
+  background: #ffffff;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mar-select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* Add / submit button */
+.mar-btn {
+  background: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.mar-btn:hover:not(:disabled) {
+  background: #4338ca;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.35);
+}
+
+.mar-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.mar-btn:disabled {
+  background: #c7d2fe;
+  color: #818cf8;
+  cursor: not-allowed;
+}
+
+/* Actions cell (aligned mode) */
+.mar-actions-cell {
+  text-align: center;
+}
+
+/* Auto-computed cell */
+.mar-auto-cell {
+  text-align: center;
+}
+
+.mar-auto-tag {
+  display: inline-block;
+  background: #e0e7ff;
+  color: #3730a3;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Empty / blank cell */
+.mar-empty {
+  color: #cbd5e1;
+  font-size: 13px;
+}

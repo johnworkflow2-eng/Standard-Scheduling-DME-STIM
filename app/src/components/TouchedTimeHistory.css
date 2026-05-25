@@ -1,0 +1,202 @@
+/* TouchedTimeHistory Component Styles */
+
+.touched-time-history {
+  position: static;
+  min-width: 120px;
+}
+
+.touched-time-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: space-between;
+}
+
+.touched-time-display {
+  flex: 1;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+.touched-time-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-size: 10px;
+  color: #64748b;
+}
+
+.touched-time-toggle:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+  color: #475569;
+}
+
+.touched-time-toggle.expanded {
+  transform: rotate(180deg);
+  background: #e0e7ff;
+  border-color: #818cf8;
+  color: #6366f1;
+}
+
+.touched-time-dropdown {
+  position: fixed;
+  min-width: 600px;
+  max-width: 800px;
+  max-height: 320px;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  z-index: 9999;
+  padding: 8px;
+  animation: fadeSlideIn 0.2s ease;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.touched-time-loading,
+.touched-time-empty {
+  padding: 16px;
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.touched-time-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.touched-time-list-header {
+  display: grid;
+  grid-template-columns: 180px 1fr 150px;
+  gap: 12px;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: 4px;
+}
+
+.touched-time-item {
+  display: grid;
+  grid-template-columns: 180px 1fr 150px;
+  gap: 12px;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 4px;
+  font-size: 13px;
+  transition: background 0.1s ease;
+  border: 1px solid #f1f5f9;
+}
+
+.touched-time-item:hover {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+.touched-time-timestamp {
+  color: #1e293b;
+  font-weight: 500;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  white-space: nowrap;
+}
+
+.touched-time-status-change {
+  color: #475569;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  word-break: break-word;
+}
+
+.touched-time-agent {
+  color: #64748b;
+  font-size: 12px;
+  word-break: break-word;
+}
+
+/* Scrollbar styling for dropdown */
+.touched-time-dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+
+.touched-time-dropdown::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.touched-time-dropdown::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.touched-time-dropdown::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .touched-time-dropdown {
+    min-width: 320px;
+    max-width: calc(100vw - 32px);
+  }
+
+  .touched-time-list-header,
+  .touched-time-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .touched-time-list-header {
+    display: none;
+  }
+
+  .touched-time-item {
+    padding: 8px;
+  }
+
+  .touched-time-timestamp::before {
+    content: "Time: ";
+    font-weight: 400;
+    color: #94a3b8;
+  }
+
+  .touched-time-status-change::before {
+    content: "Status: ";
+    font-weight: 400;
+    color: #94a3b8;
+  }
+
+  .touched-time-agent::before {
+    content: "Agent: ";
+    font-weight: 400;
+    color: #94a3b8;
+  }
+}
